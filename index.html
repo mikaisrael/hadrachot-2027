@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>הדרכות צוות 2027</title>
+<meta name="claude:search" content="אתר נגיש בעברית עם תוכנית ההדרכות השנתית של צוות תעסוקה: גאנט של 25 מפגשים לפי חודשים ותחומים, ומערך מלא של 90 דקות לכל מפגש. אפשר לסנן לפי תחום, לחפש נושא, להגדיל טקסט ולעבור לניגודיות גבוהה. נראה כמו לוח זמנים מודפס עם צבע לכל תחום.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a calm, clear reference the team uses every two weeks
+   IDEA a printed wall planner pinned in the staff room: a year grid, then a binder of session sheets
+   PICTURE the year grid itself: domains down the side, months across, a dated chip for every session
+   COLOUR deep green ground for the top band, white paper, coral for "next"; eight soft domain tints, each also named in words
+   TYPE Assistant 800 + Assistant (Hebrew)
+   LAYOUT title and next-session card over the full-width grid; then summary, then sessions; one column on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1714);--ink:light-dark(#14201c,#e9f1ed);--mute:light-dark(#45554f,#a9bab3);--line:light-dark(#d5ded9,#2c3a35);--top:#00463c;--topink:#ffffff;--lime:#e6f5c8;--hot:light-dark(#c2412f,#ff8a73);--card:light-dark(#f6f9f7,#16211d);--fs:17px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root.hc{--bg:#fff;--ink:#000;--mute:#000;--line:#000;--top:#000;--card:#fff;--hot:#a10000;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.6 Assistant,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;letter-spacing:-.01em;margin:0 0 .4em;text-wrap:balance}
+h2{font-size:clamp(26px,3.2vw,34px);font-weight:800}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.scroll{overflow-x:auto}
+.d0{--c:light-dark(#ece4fb,#3a2f55)}.d1{--c:light-dark(#dde9fd,#233a5e)}.d2{--c:light-dark(#d6f2ef,#1d4744)}.d3{--c:light-dark(#fde5d2,#5a3a1f)}.d4{--c:light-dark(#fbf0bf,#4d4419)}.d5{--c:light-dark(#dcf2d9,#24472a)}.d6{--c:light-dark(#e7eaec,#333b40)}.d7{--c:light-dark(#fbdcdc,#5a2727)}
+:root.hc [class*=" d"],:root.hc [class^=d]{--c:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+.skip{position:absolute;inset-inline-start:12px;top:-60px;background:var(--hot);color:#fff;padding:10px 16px;border-radius:6px;z-index:9;font-weight:600}
+.skip:focus{top:12px}
+.tools{background:var(--top);color:var(--topink);border-bottom:1px solid #ffffff33}
+.tools .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:8px max(5vw,16px)}
+.tools nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+.tools nav a{color:var(--topink);text-decoration:none;padding:10px 0;font-weight:600}
+.tools nav a:hover{text-decoration:underline}
+.acc{display:flex;gap:6px;align-items:center}
+.acc button{min-height:44px;min-width:44px;padding:0 12px;border:1px solid #ffffff88;background:transparent;color:var(--topink);border-radius:6px;font:600 15px Assistant,sans-serif;cursor:pointer}
+.acc button[aria-pressed=true]{background:var(--lime);color:#00332b}
+header.top{background:var(--top);color:var(--topink)}
+header.top .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:end}
+header.top h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+header.top p{margin:0;max-width:60ch;color:#e7f3ee}
+.facts{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:20px}
+.facts div{white-space:nowrap}.facts b{display:block;font-size:30px;line-height:1;font-weight:800;color:var(--lime)}
+.next{background:var(--lime);color:#00332b;border-radius:10px;padding:18px 20px}
+.next h2{font-size:15px;font-weight:600;margin:0 0 6px}
+.next .t{font-size:22px;font-weight:800;line-height:1.2}
+.next .w{font-size:17px;margin-top:4px}
+.next a{display:inline-block;margin-top:10px;font-weight:700;min-height:44px;padding-top:10px}
+:root.hc .next{border:3px solid #000;background:#fff}
+@media(max-width:760px){header.top .wrap{grid-template-columns:1fr}}
+</style>
+<a class="skip" href="#main">דילוג לתוכן הראשי</a>
+<div class="tools" role="region" aria-label="ניווט והגדרות נגישות">
+  <div class="wrap">
+    <nav aria-label="ניווט ראשי">
+      <a href="#gantt">גאנט שנתי</a><a href="#summary">סיכום לפי תחום</a><a href="#plans">מערכי ההדרכה</a><a href="#structure">מבנה מפגש</a><a href="#a11y">הצהרת נגישות</a>
+    </nav>
+    <div class="acc" role="group" aria-label="התאמות תצוגה">
+      <button type="button" id="fsDown" aria-label="הקטנת טקסט">א−</button>
+      <button type="button" id="fsUp" aria-label="הגדלת טקסט">א+</button>
+      <button type="button" id="hcBtn" aria-pressed="false">ניגודיות גבוהה</button>
+    </div>
+  </div>
+</div>
+<header class="top band">
+  <div class="wrap">
+    <div>
+      <h1>תוכנית הדרכות צוות התעסוקה 2027</h1>
+      <p>25 מפגשים של 90 דקות, אחת לשבועיים, לחמישה אנשי צוות. כל מפגש מתמקד בנושא אחד מתוך שמונה תחומים, וכולל מערך מלא: מטרות, מהלך, חומרים ומשימת יישום.</p>
+      <div class="facts" aria-label="נתונים עיקריים">
+        <div><b>25</b>מפגשים</div><div><b>37.5</b>שעות הדרכה</div><div><b>8</b>תחומים</div><div><b>5</b>אנשי צוות</div>
+      </div>
+    </div>
+    <section class="next" aria-labelledby="nextH">
+      <h2 id="nextH">המפגש הבא</h2>
+      <div id="nextBox" aria-live="polite"></div>
+    </section>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<style>
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 16px;padding:0;list-style:none;font-size:15px}
+.legend li{display:flex;align-items:center;gap:6px}
+.sw{width:16px;height:16px;border-radius:4px;background:var(--c);border:1px solid var(--ink)}
+table.g{border-collapse:collapse;width:100%;min-width:880px;font-size:15px}
+table.g caption{text-align:start;color:var(--mute);padding-bottom:8px}
+table.g th,table.g td{border-bottom:1px solid var(--line);padding:6px 4px;vertical-align:middle}
+table.g thead th{font-weight:600;color:var(--mute);font-size:14px;text-align:center}
+table.g tbody th{text-align:start;font-weight:600;width:190px;padding-inline-end:12px}
+table.g td{text-align:center;border-inline-start:1px solid var(--line)}
+.chip{display:inline-flex;align-items:center;justify-content:center;min-width:40px;min-height:40px;margin:2px;border-radius:8px;background:var(--c);border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);font-weight:800;text-decoration:none;color:var(--ink);font-variant-numeric:tabular-nums}
+.chip:hover{border-color:var(--ink)}
+.chip.nx{outline:3px solid var(--hot);outline-offset:1px}
+.note{font-size:15px;color:var(--mute);margin-top:10px}
+</style>
+<section class="band" id="gantt" aria-labelledby="ganttH">
+  <div class="wrap">
+    <h2 id="ganttH">גאנט שנתי: מפגש בכל תחום, פרוס על כל השנה</h2>
+    <ul class="legend" id="legend" aria-label="מקרא תחומים"></ul>
+    <div class="scroll" role="region" aria-label="טבלת הגאנט, אפשר לגלול לצדדים" tabindex="0">
+      <table class="g" id="gTable">
+        <caption>בכל משבצת מופיע היום בחודש שבו מתקיים המפגש. לחיצה על המספר פותחת את המערך.</caption>
+      </table>
+    </div>
+    <p class="note">שינויים בלוח בגלל חגים: המפגש של 27.4 (חול המועד פסח) הוזז ל־5.5, ובמקום המפגש של 11.5 (יום הזיכרון) לא נקבע מפגש אחר. המפגשים בימי שלישי, חוץ מ־5.5 שחל ביום רביעי.</p>
+  </div>
+</section>
+
+<style>
+#summary{background:var(--card);border-block:1px solid var(--line)}
+.bars{display:grid;gap:10px;max-width:820px}
+.bar{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) max-content;gap:12px;align-items:center}
+.bar .tr{height:26px;background:color-mix(in srgb,var(--line) 50%,transparent);border-radius:5px;overflow:hidden}
+.bar .fl{height:100%;background:var(--c);border-inline-end:2px solid var(--ink)}
+.bar .v{white-space:nowrap;font-variant-numeric:tabular-nums;font-size:15px}
+@media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr) max-content}.bar .tr{grid-column:1/-1;grid-row:2}}
+</style>
+<section class="band" id="summary" aria-labelledby="sumH">
+  <div class="wrap">
+    <h2 id="sumH">עבודת צוות וחוסן מקבלת הכי הרבה זמן: 5 מפגשים</h2>
+    <p>מספר המפגשים והשעות בכל תחום. כל מפגש נמשך 90 דקות.</p>
+    <div class="bars" id="bars"></div>
+  </div>
+</section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 14px}
+.filters button{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Assistant,sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end;margin-bottom:8px}
+.search label{display:grid;gap:4px;font-weight:600;font-size:15px}
+.search input{font:16px Assistant,sans-serif;min-height:44px;padding:0 12px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);color:var(--ink);width:min(340px,100%)}
+.small{background:none;border:1px solid var(--line);border-radius:6px;min-height:44px;padding:0 14px;color:var(--ink);font:600 15px Assistant,sans-serif;cursor:pointer}
+#count{color:var(--mute);font-size:15px;margin:0 0 12px}
+.plan{border:1px solid var(--line);border-radius:10px;margin-bottom:12px;background:var(--bg);border-inline-start:8px solid var(--c)}
+.plan summary{cursor:pointer;padding:14px 18px;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 16px;align-items:baseline;list-style:none}
+.plan summary::-webkit-details-marker{display:none}
+.plan summary .n{font-size:24px;font-weight:800;font-variant-numeric:tabular-nums;grid-row:span 2}
+.plan summary h3{font-size:20px;margin:0}
+.plan summary .m{font-size:15px;color:var(--mute)}
+.plan summary::after{content:"פתיחה";grid-column:2;font-size:14px;font-weight:600;text-decoration:underline}
+.plan[open] summary::after{content:"סגירה"}
+.body{padding:0 18px 18px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px}
+.body table{border-collapse:collapse;width:100%;font-size:16px}
+.body th,.body td{text-align:start;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.body th{font-size:14px;color:var(--mute);font-weight:600}
+.body td.t{white-space:nowrap;font-weight:700;width:70px}
+.body dl{margin:0}.body dt{font-weight:800;margin-top:10px}.body dd{margin:2px 0 0}
+.qs{grid-column:1/-1;border-top:1px solid var(--line);padding-top:12px;columns:2 320px;column-gap:28px}
+.qs h4{font-size:19px;margin:0 0 6px;column-span:all}
+.qs h5{font-size:16px;margin:12px 0 4px;break-after:avoid}
+.qs ul{margin:0;padding-inline-start:20px;break-inside:avoid}
+.body .goal{grid-column:1/-1;margin:0;font-size:17px}
+@media(max-width:760px){.body{grid-template-columns:1fr}}
+</style>
+<section class="band" id="plans" aria-labelledby="plansH">
+  <div class="wrap">
+    <h2 id="plansH">מערכי ההדרכה</h2>
+    <div class="search">
+      <label for="q">חיפוש נושא או מילה
+        <input id="q" type="search" autocomplete="off" placeholder="למשל: מעסיקים, אוטיזם, תיעוד">
+      </label>
+      <button type="button" class="small" id="openAll">פתיחת כל המערכים</button>
+      <button type="button" class="small" id="closeAll">סגירת כל המערכים</button>
+    </div>
+    <div class="filters" role="group" aria-label="סינון לפי תחום" id="filters"></div>
+    <p id="count" role="status" aria-live="polite"></p>
+    <div id="list"></div>
+  </div>
+</section>
+
+<style>
+#structure{background:var(--card);border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin:16px 0 8px;padding:0;list-style:none;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.steps li{padding:14px;background:var(--bg);border-inline-end:1px solid var(--line)}
+.steps li:last-child{border-inline-end:0}
+.steps b{display:block;font-size:26px;font-weight:800;line-height:1}
+.steps span{display:block;font-weight:700;margin-top:6px}
+.steps small{display:block;font-size:15px;color:var(--mute)}
+@media(max-width:700px){.steps{grid-template-columns:1fr}.steps li{border-inline-end:0;border-bottom:1px solid var(--line)}}
+</style>
+<section class="band" id="structure" aria-labelledby="stH">
+  <div class="wrap">
+    <h2 id="stH">מבנה קבוע לכל מפגש: 90 דקות בחמישה שלבים</h2>
+    <ol class="steps">
+      <li><b>10</b><span>פתיחה</span><small>חיבור לנושא דרך שאלה או מקרה קצר מהשטח</small></li>
+      <li><b>25</b><span>הקניה</span><small>הידע המרכזי: מושגים, עקרונות, דוגמאות</small></li>
+      <li><b>30</b><span>תרגול</span><small>זוגות או שלשות: מקרה, משחק תפקידים או כתיבה</small></li>
+      <li><b>15</b><span>יישום</span><small>מה זה משנה בעבודה עם הבוגרים והמעסיקים</small></li>
+      <li><b>10</b><span>סיכום</span><small>תובנה אחת מכל משתתף/ת ומשימת יישום</small></li>
+    </ol>
+    <p>הכנה קבועה: לוח מחיק או פליפצ׳ארט, דפי תרגול מודפסים, ומקרה מהשטח שהשמות והפרטים המזהים בו הוסרו או שונו. משימת היישום נבדקת בפתיחת המפגש הבא, בשתיים־שלוש דקות.</p>
+  </div>
+</section>
+
+<style>
+#a11y .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+#a11y ul{margin:0;padding-inline-start:20px}
+.blank{display:inline-block;min-width:12em;border-bottom:1px solid var(--ink)}
+@media(max-width:700px){#a11y .cols{grid-template-columns:1fr}}
+footer{background:var(--top);color:var(--topink)}
+footer p{margin:0}
+</style>
+<section class="band" id="a11y" aria-labelledby="aH">
+  <div class="wrap">
+    <h2 id="aH">הצהרת נגישות</h2>
+    <div class="cols">
+      <div>
+        <p>האתר נבנה כך שכל אנשי הצוות יוכלו להשתמש בו, גם עם קורא מסך, גם בניווט במקלדת בלבד וגם בטלפון. ההתאמות נעשו לפי ההנחיות של WCAG 2.0 ברמה AA. בישראל, תקן 5568 מבוסס על ההנחיות האלה.</p>
+        <ul>
+          <li>האתר כתוב בעברית, ומוגדר מימין לשמאל.</li>
+          <li>קישור לדילוג לתוכן הראשי, וניווט מלא במקלדת עם סימון ברור של המיקום.</li>
+          <li>כפתורים להגדלה ולהקטנה של הטקסט, ומצב ניגודיות גבוהה.</li>
+          <li>כל תחום מסומן בצבע וגם בשמו, כך שהמידע לא מועבר רק בצבע.</li>
+          <li>כותרות וטבלאות מסומנות כך שקורא מסך יכול לזהות אותן.</li>
+          <li>האתר מכבד את הגדרת המכשיר לצמצום תנועה.</li>
+        </ul>
+      </div>
+      <div>
+        <p><strong>נתקלתם בבעיית נגישות?</strong> אפשר לפנות לרכזת:</p>
+        <p>שם: <span class="blank" aria-label="להשלמה">&nbsp;</span></p>
+        <p>טלפון: <span class="blank" aria-label="להשלמה">&nbsp;</span></p>
+        <p>דוא״ל: <span class="blank" aria-label="להשלמה">&nbsp;</span></p>
+        <p class="note">פרטי הקשר נשארו ריקים כדי שהרכזת תשלים אותם.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="band">
+  <div class="wrap"><p>תוכנית הדרכות צוות התעסוקה · 2027 · הגאנט והנוכחות מתעדכנים בגיליון של הצוות.</p></div>
+</footer>
+
+<script>
+{
+const DOM=["עבודת צוות וחוסן","תעסוקה נתמכת","זכויות והתאמות","היכרות עם האוכלוסייה","תקשורת ומשפחות","עבודה מול מעסיקים","תיעוד וכלים","אתיקה ובטיחות"];
+const T=["10 דק׳","25 דק׳","30 דק׳","15 דק׳","10 דק׳"],TL=["פתיחה","הקניה","תרגול","יישום","סיכום"];
+const R="רכזת",X="מנחה חיצוני",P="איש/אשת צוות (הדרכת עמיתים)";
+const CASEQ=[["שלב 1. הכנת המציג/ה (לפני המפגש, כרבע שעה)",["מי הבוגר/ת, בלי פרטים מזהים: גיל בערך, איפה עובד/ת או רוצה לעבוד, ממתי בליווי?","מה הבוגר/ת רוצה לעצמו/ה, במילים שלו/ה?","מה החוזקות שלו/ה, ומה עובד טוב?","מה הקושי? ממתי? באילו מצבים הוא מופיע ובאילו לא?","מי עוד מעורב (משפחה, מעסיק, גורם מטפל), ומה כל אחד מהם אומר?","מה כבר ניסיתי, ומה קרה?","מה השאלה שלי לצוות? משפט אחד שמתחיל ב\"איך אני יכול/ה...\""]],["שלב 2. שאלות הבהרה (עובדות בלבד)",["מה בדיוק קורה כש...? אפשר דוגמה מהשבוע האחרון?","איך הבוגר/ת מסביר/ה את המצב?","מה המעסיק אמר, במילים שלו?","היו פעמים שזה הלך טוב? מה היה שונה אז?","מה כבר הוסכם עם הבוגר/ת?","מה התנאים בעבודה: שעות, משימות, מי האחראי/ת הישיר/ה?","לא שואלים \"למה לא ניסית...?\" או \"אולי כדאי...?\". אלה עצות בצורת שאלה, והמנחה עוצר/ת אותן בעדינות."]],["שלב 3. שאלות מעמיקות (לעורר חשיבה, לא לפתור)",["מה הכי מטריד אותך במקרה הזה?","איך ייראה מצב של הצלחה בעוד חודש?","מה הבוגר/ת היה/הייתה אומר/ת אילו היה/הייתה כאן?","איזו הנחה שלך כדאי לבדוק?","מה היית עושה אילו לא היו מגבלות של זמן או של נהלים?","מה התפקיד שלך כאן, ומה לא באחריותך?"]],["שלב 4. סבב רעיונות (משפט או שניים לכל אחד/ת)",["\"אילו זה היה המקרה שלי, הייתי מנסה...\"","\"שאלה שהייתי בודק/ת עם הבוגר/ת היא...\"","\"משהו שעבד לי במצב דומה...\""]],["שלב 5. תגובת המציג/ה",["מה ממה ששמעתי הכי מתאים לבוגר/ת הזה/הזאת?","מה הצעד הראשון שלי, ועד מתי?","במה אני צריך/ה עזרה מהרכזת או מהצוות?"]],["שלב 6. למידה צוותית",["איזה עיקרון עלה כאן שנכון גם למקרים שלנו?","יש משהו בנוהל או בדרך העבודה שלנו שכדאי לשנות?"]]];
+const S=[
+[1,"2027-01-05",0,"פתיחת שנה: מטרות הדרכה אישיות וצוותיות",R,"לבנות שפה משותפת לשנת ההדרכה, ושכל איש/אשת צוות יבחר/תבחר יעד למידה אישי.",["סבב: \"רגע אחד מהשנה שעברה שאני גאה בו בעבודה עם בוגר/ת\"","הצגת הגאנט השנתי, התחומים והמבנה הקבוע. מה מצופה מהצוות ומה מצופה ממני","עבודה אישית ובזוגות: איפה אני חזק/ה, איפה אני רוצה לגדול. כל אחד/ת מנסח/ת יעד אחד מדיד לשנה","הצגת היעדים בקבוצה וחיבור לנושאי ההדרכות. הסכמות צוות (זמנים, השתתפות, סודיות)","כל אחד/ת כותב/ת את היעד על כרטיס, הכרטיסים נשמרים לסיכום השנה"],"גאנט מודפס, כרטיסי יעד, דף הסכמות צוות.","","לשתף את היעד האישי בשיחת הדרכה פרטנית עד סוף החודש."],
+[2,"2027-01-19",1,"מודל התעסוקה הנתמכת: עקרונות ושלבים",R,"הכרת עקרונות המודל ושלביו, ומיפוי איפה כל משתתף/ת שלנו נמצא/ת בתהליך.",["שאלה פותחת: \"מה ההבדל בין למצוא עבודה לבין להחזיק בעבודה?\"","עקרונות המודל: עבודה בשוק הפתוח, שכר, בחירה של האדם, \"קודם השמה ואז הכשרה\", ליווי לאורך זמן. השלבים: היכרות, התאמה, השמה, ליווי, התמדה","בשלשות: כל קבוצה מקבלת שני מקרים מהשטח (בלי פרטים מזהים) ומסמנת באיזה שלב הם ומה הצעד הבא","איפה אנחנו עובדים לפי המודל ואיפה אנחנו סוטים ממנו? מה מעכב?","סיכום: שלושה עקרונות שאנחנו מתחייבים אליהם כצוות"],"תרשים שלבי המודל, כרטיסי מקרה.","","לסמן לכל משתתף/ת בקייס-לואד את השלב שלו/ה ואת הצעד הבא."],
+[3,"2027-02-02",1,"בניית תכנית תעסוקה אישית ממוקדת אדם",R,"לבנות תכנית שנשענת על חוזקות ורצונות של הבוגר/ת, ולשתף אותו/ה באמת בתכנון.",["תרגיל: כל אחד/ת כותב/ת 3 דברים שהוא/היא טוב/ה בהם ואוהב/ת לעשות. מה זה מלמד על עבודה מתאימה?","מרכיבי התכנית: פרופיל אישי, חוזקות, העדפות, תנאים נחוצים, מטרות קצרות וארוכות, מי עושה מה. איך שואלים שאלות פתוחות ונגישות","משחק תפקידים בזוגות: שיחת תכנון עם בוגר/ת. אחד/ת מראיין/ת, אחד/ת משחק/ת בוגר/ת, וממלאת טיוטת תכנית","מה היה קשה? איפה נטינו לדבר במקום הבוגר/ת? איך משלבים את המשפחה בלי לוותר על קולו/ה","סיכום ותבנית תכנית אחידה לצוות"],"תבנית תכנית אישית, דף שאלות פתוחות בשפה פשוטה.","","לבנות או לעדכן תכנית אחת יחד עם בוגר/ת, ולהביא אותה לניתוח במפגש הבא."],
+[4,"2027-02-16",2,"מיצוי זכויות: קצבה, הכנסה מעבודה ושכר מותאם",X+" (מומחה/ית לזכויות)","שהצוות יבין איך הכנסה מעבודה משפיעה על הקצבה, ויוכל להסביר את זה לבוגרים ולמשפחות בשפה פשוטה.",["איסוף שאלות שהצוות שומע מבוגרים וממשפחות (\"אם אעבוד, יורידו לי את הקצבה?\")","הרצאת המנחה: הקשר בין שכר לקצבת נכות, שכר מינימום מותאם ומי זכאי לו, זכויות נוספות וגורמים שאפשר להפנות אליהם","בקבוצות: פתרון שלושה תרחישים של בוגרים (היקף משרה ושכר שונים) ובדיקה מה קורה לקצבה","ניסוח הסבר של שתי דקות בשפה פשוטה לבוגר/ת או להורה","סיכום ודף \"שאלות נפוצות\" שהצוות ישתמש בו"],"מצגת המנחה, דף תרחישים, קישורים לאתרי זכויות רשמיים.","לבקש מהמנחה לוודא שהנתונים מעודכנים לשנת 2027.","לזהות בוגר/ת אחד/ת שלא ממצה זכות ולהתחיל תהליך."],
+[5,"2027-03-02",3,"מוגבלות שכלית התפתחותית: למידה והדרכה במקום העבודה",X,"להכיר דרכים ללמד משימה חדשה במקום העבודה, ולהתאים הדרכה ליכולות של כל בוגר/ת.",["תרגיל חוויתי: ללמוד משימה פשוטה מהסבר מילולי מהיר בלבד. מה הרגשנו?","פירוק משימה לשלבים קטנים, הדגמה, תרגול מודרך, חיזוק, הפחתת עזרה בהדרגה. עזרים חזותיים: תמונות, רשימות, סימון צבעים","בזוגות: בחירת משימה אמיתית ממקום עבודה של בוגר/ת, פירוק לשלבים והכנת כרטיס עזר חזותי","הצגת הכרטיסים ומשוב: האם בוגר/ת יוכל/תוכל להשתמש בזה לבד?","סיכום: מה אני לוקח/ת לליווי הבא"],"דוגמאות לכרטיסי משימה, דפים וטושים, אפשרות להדפיס תמונות.","","להכין ולנסות כרטיס משימה עם בוגר/ת אחד/ת."],
+[6,"2027-03-16",4,"שפה פשוטה ותקשורת נגישה",R,"לכתוב ולדבר בשפה פשוטה, ולשפר לפחות מסמך אחד של העמותה.",["קריאת טקסט רשמי מסובך (מכתב מגוף ציבורי) ושאלה: מה בדיוק ביקשו כאן?","עקרונות השפה הפשוטה: משפטים קצרים, מילים מוכרות, רעיון אחד במשפט, פנייה ישירה, עיצוב ברור, תמונות תומכות. הבדיקה: להסביר ולבקש מהאדם להסביר בחזרה","בזוגות: כל זוג מקבל מסמך שלנו (טופס הסכמה, הודעה, תכנית) וכותב אותו מחדש בשפה פשוטה","השוואה לפני ואחרי. איפה עוד אנחנו מדברים בשפה לא נגישה (שיחות טלפון, הודעות ווטסאפ)?","סיכום וקביעת מסמך אחד שיוחלף רשמית"],"מסמכים קיימים של העמותה, דף עקרונות שפה פשוטה.","","לשלוח הודעה אחת בשבוע לבוגרים בשפה פשוטה ולבדוק אם הובנה."],
+[7,"2027-03-30",5,"פיתוח משרות ופנייה למעסיקים",R,"לאתר מעסיקים מתאימים ולפתוח שיחה שמדגישה את הערך לעסק.",["סבב: \"המעסיק הכי טוב שעבדתי איתו, ולמה\"","איך מאתרים מעסיקים (רשת קשרים, עסקים בשכונה, התאמה לתחומי עניין של בוגרים). מה מעסיק צריך לשמוע: ערך לעסק, ליווי מקצועי, כתובת לפניות. התמודדות עם התנגדויות נפוצות","משחק תפקידים: שיחת טלפון ראשונה ופגישה עם מעסיק. המעסיק מעלה התנגדות, והצוות מתרגל תגובה","בניית מאגר: כל אחד/ת מוסיף/ה שלושה מעסיקים פוטנציאליים לרשימה משותפת","סיכום ו\"פסקת פתיחה\" אחידה לפנייה למעסיקים"],"דף התנגדויות ותשובות, טבלת מאגר מעסיקים.","","לפנות לשני מעסיקים חדשים עד המפגש הבא."],
+[8,"2027-04-13",0,"מניעת שחיקה וחוסן אישי",X,"לזהות סימנים מוקדמים של שחיקה, ולבנות לכל איש/אשת צוות שני כלים אישיים ותמיכה הדדית בצוות.",["\"מד אנרגיה\": כל אחד/ת מסמן/ת על סקאלה 1–10 איפה הוא/היא עכשיו, בלי חובה להסביר","מה זה שחיקה ומה זו עייפות חמלה, סימנים מוקדמים, גורמי סיכון בעבודה טיפולית ותעסוקתית, מה מגן עלינו","עבודה אישית: \"מה ממלא אותי ומה מרוקן אותי בעבודה\". אחר כך בזוגות: בחירת שני כלים מעשיים לשבועות הקרובים","מה הצוות יכול לעשות: חלוקת עומס, שיחות פריקה, ימים שקטים. הסכמה על צעד צוותי אחד","סבב סיום: מילה אחת שאני לוקח/ת איתי"],"דף עבודה אישי, רשימת כלים לוויסות והתאוששות.","המפגש עוסק בחוסן ולא בטיפול. כדאי שהמנחה יכין/תכין מראש רשימת גורמי תמיכה למי שירצה להמשיך. שבוע לפני פסח.","לנסות את שני הכלים ולשתף בפתיחת המפגש הבא מה עבד."],
+[9,"2027-05-05",3,"אוטיזם בעבודה: חושים, שגרה ותקשורת",X,"להבין רגישויות חושיות וצורך בצפיות, ולתכנן התאמות סביבה ותקשורת במקום העבודה.",["תרגיל חושי: לבצע משימה פשוטה עם רעש רקע ואור חזק. מה זה עשה לריכוז?","המאפיינים המרכזיים בעבודה: עיבוד חושי, תקשורת מילולית ישירה, צורך בשגרה, קושי במעברים ובשינויים לא צפויים. נקודות החוזק שמעסיקים מעריכים","בשלשות: מקרה של עובד/ת במקום עבודה רועש עם שינויים תכופים במשמרות. בניית רשימת התאמות ותסריט שיחה עם המנהל/ת","איך מכינים בוגר/ת לשינוי (לוח זמנים חזותי, הודעה מוקדמת, סיפור חברתי)","סיכום: שלוש התאמות פשוטות שכדאי להציע לכל מעסיק"],"כרטיסי מקרה, דוגמאות ללוחות זמנים חזותיים.","הוזז מ־27.4 (חול המועד פסח) ליום רביעי.","לבדוק עם בוגר/ת אחד/ת על הרצף אם יש גורם חושי מפריע בעבודה, ולהציע התאמה."],
+[10,"2027-05-25",2,"התאמות ונגישות במקום העבודה",R,"לזהות צורך בהתאמה, להציג אותה למעסיק כפתרון פשוט, ולהכיר מקורות סיוע.",["שאלה פותחת: \"איזו התאמה הכי פשוטה שראיתם עושה את ההבדל?\"","סוגי התאמות: בשעות ובהיקף, בהגדרת התפקיד, בסביבה הפיזית, בהדרכה ובתקשורת, בעזרים ובטכנולוגיה. חובת המעסיק לבצע התאמות סבירות, ומקורות מימון וסיוע למעסיקים","בזוגות: לכל זוג מקרה של קושי בעבודה. מזהים את הצורך, בוחרים התאמה, ומתרגלים שיחה קצרה עם המעסיק","איך מערבים את הבוגר/ת בבקשת ההתאמה ושומרים על פרטיותו/ה","סיכום: בניית \"בנק התאמות\" משותף לצוות"],"כרטיסי מקרה, תבנית בנק התאמות.","כדאי לבדוק מראש אילו תוכניות סיוע למעסיקים פועלות ב־2027. המפגש של 11.5 לא נקבע (יום הזיכרון).","להוסיף לבנק ההתאמות שתי התאמות מהשטח."],
+[11,"2027-06-08",1,"ליווי בשטח (Job coaching) והפחתת תמיכה הדרגתית",R,"לתכנן ליווי בשטח שמוביל לעצמאות, ולדעת מתי ואיך להפחית תמיכה.",["שאלה: \"מתי הרגשתם שאתם מחזיקים בוגר/ת יותר מדי?\"","שלבי הליווי: היכרות עם הסביבה, הדרכה צמודה, תמיכה חלקית, ביקורים יזומים, מעקב. מדדים להפחתת תמיכה. בניית תמיכה טבעית: עמית/ה או חונך/ת בעבודה","בשלשות: לכל קבוצה בוגר/ת דמיוני/ת בחודש השני לעבודה. תכנון ליווי לשלושה חודשים עם יעדים ותאריכים","הצגת התכניות ודיון: מה מפחיד אותנו בהפחתת תמיכה, ואיך מתמודדים","סיכום: טופס תכנית ליווי אחיד"],"טופס תכנית ליווי, טבלת מדדים להפחתת תמיכה.","","לבנות תכנית הפחתת תמיכה לבוגר/ת אחד/ת שכבר עובד/ת."],
+[12,"2027-06-22",7,"אתיקה, גבולות וקשר מקצועי",X,"לזהות דילמות אתיות בעבודה היומיומית, ולהסכים כצוות על גבולות ברורים.",["\"מסכים / לא מסכים\": משפטים כמו \"מותר לתת לבוגר/ת את המספר הפרטי שלי\". כל אחד/ת נעמד/ת בצד אחר של החדר","עקרונות: כבוד ואוטונומיה, פרטיות וסודיות, יחסי כוח, מתנות וקשרים אישיים, שיתוף מידע עם משפחה ומעסיק","בקבוצות קטנות: שלוש דילמות מהשטח. לכל אחת: מה הבעיה, מה האפשרויות, מה נכון לעשות ולמי פונים","ניסוח \"כללי הבית\" של הצוות, שלושה עד חמישה כללים","סיכום: למי פונים כשיש דילמה, ותזכורת לנהלי הדיווח של העמותה"],"כרטיסי משפטים, דילמות כתובות, נהלי העמותה.","","לתעד דילמה אחת מהשבועיים הקרובים ולהביא אותה לשיחת הדרכה."],
+[13,"2027-07-06",6,"תיעוד מקצועי וכתיבת דוחות",R,"לכתוב תיעוד ענייני, מכבד ואחיד, שמשרת את הבוגר/ת ואת הצוות.",["שני קטעי תיעוד על אותו אירוע, אחד שיפוטי ואחד ענייני. מה ההבדל?","מה מתעדים ומתי, תיאור התנהגות לעומת פרשנות, שפה מכבדת, מה לא כותבים, שמירת מידע. התבנית האחידה של העמותה","כל אחד/ת כותב/ת תיעוד על מקרה כתוב, ובזוגות עוברים על התיעוד לפי רשימת בדיקה","איפה התיעוד שלנו לא אחיד היום? מה נשנה?","סיכום: רשימת בדיקה קצרה לתיעוד"],"דוגמאות תיעוד, תבנית התיעוד של העמותה, רשימת בדיקה.","","לעבור על שלושה תיעודים שלי מהחודש האחרון ולתקן לפי הרשימה."],
+[14,"2027-07-20",5,"הכנת מקום העבודה לקליטה: הדרכת מנהלים ועמיתים",R,"להכין מנהל/ת ועמיתים לקליטת עובד/ת עם מוגבלות, ולמנות חונך/ת טבעי/ת בעבודה.",["שאלה: \"מה היה קורה אם בוגר/ת היה/הייתה מתחיל/ה מחר בלי הכנה?\"","מה מעסיק צריך לדעת (ומה לא, כדי לשמור על פרטיות), שיחת הכנה עם המנהל/ת, הדרכה קצרה לעמיתים, בחירת חונך/ת והגדרת תפקידו/ה, הפחתת סטיגמה","בזוגות: הכנת מפגש הדרכה של 15 דקות לעמיתים במקום עבודה אמיתי, והצגה קצרה לקבוצה","משוב והתאמת המפגש לסוגי עסקים שונים (מטבח, מחסן, משרד)","סיכום: ערכת קליטה למעסיק"],"תבנית ערכת קליטה, דף \"שאלות שעמיתים שואלים\".","","להשתמש בערכת הקליטה בהשמה הקרובה."],
+[15,"2027-08-03",0,"ניתוח מקרים בצוות",P,"לחשוב יחד על מקרה מורכב בשיטה מסודרת, ולתת לאיש/אשת צוות התנסות בהנחיה.",["הצגת השיטה והתפקידים: מציג/ה, מנחה, שומר/ת זמן, רושם/ת. כללי השיח: מדברים על המקרה ולא על האדם, בלי פרטים מזהים, בלי ביקורת","הצגת המקרה לפי דף ההכנה (10 דק׳), ואחריה סבב שאלות הבהרה (15 דק׳): עובדות בלבד, בלי עצות","שאלות מעמיקות (10 דק׳), ואחריהן סבב רעיונות (20 דק׳). המציג/ה מקשיב/ה ורושם/ת בלי להגיב","תגובת המציג/ה: מה לוקח/ת ומה הצעד הראשון. אחר כך למידה צוותית: מה המקרה מלמד את כולנו","סיכום: מה עבד בשיטה, ומי מציג/ה ומי מנחה במפגש 20"],"דף הכנה למציג/ה (השאלות של שלב 1), שנשלח שבוע לפני המפגש. דף שאלות מודפס לשלבים 2–6 לכל משתתף/ת. טיימר.","אוגוסט הוא תקופת חופשות. זה מפגש פנימי וקל להנחיה, כדי שיתקיים גם בהרכב חלקי.","המציג/ה מעדכן/ת במפגש 20 מה ניסה/ניסתה, מה קרה ומה הבוגר/ת אמר/ה.",CASEQ],
+[16,"2027-08-17",6,"כלים דיגיטליים ובינה מלאכותית בעבודה השוטפת",R,"להכיר כלים שחוסכים זמן בעבודה ועוזרים לבוגרים בעצמאות, ולשמור על פרטיות המשתתפים.",["סבב: באיזה כלי דיגיטלי אני כבר משתמש/ת, ובמה אני מבזבז/ת הכי הרבה זמן","כלים לצוות: יומן משותף, תזכורות, טפסים דיגיטליים. כלים לבוגרים: תזכורות בטלפון, לוח משימות בתמונות. בינה מלאכותית: ניסוח הודעה בשפה פשוטה, סיכום מסמך ארוך","תרגול על הטלפון או המחשב בזוגות: הכנת תזכורת יומית לבוגר/ת, וניסוח הודעה בשפה פשוטה בעזרת כלי בינה מלאכותית","כללי פרטיות: מה אסור להכניס לכלים חיצוניים (שמות, ת״ז, מידע רפואי), ומה מותר לפי מדיניות העמותה","סיכום: כלי אחד שכל אחד/ת מתחיל/ה להשתמש בו"],"טלפונים או מחשבים, דף כללי פרטיות.","כדאי לבדוק לפני המפגש מה מדיניות העמותה לגבי שימוש בכלי בינה מלאכותית.","להשתמש בכלי שנבחר במשך שבועיים ולדווח מה עבד."],
+[17,"2027-08-31",3,"מוגבלות נפשית בתעסוקה: זיהוי קשיים ותמיכה",X,"לזהות סימני מצוקה אצל עובד/ת, לנהל שיחה תומכת, ולדעת מתי ולמי להפנות.",["שאלה: \"מה ההבדל בין יום רע לבין סימן שצריך לשים לב אליו?\"","הרצאת המנחה: מוגבלות נפשית בעבודה, סימנים להחמרה (שינוי בהתנהגות, היעדרויות, הסתגרות), השפעת לחץ בעבודה, מה עוזר להתמדה","משחק תפקידים בשלשות: שיחה עם עובד/ת שנראה/ית במצוקה. תרגול הקשבה, שאלות פתוחות ושיקוף","מתי מפנים ולמי: גורם מטפל, משפחה, הרכזת. מיפוי הגורמים שזמינים לנו","סיכום ודף גורמי הפניה"],"תרחישים למשחק תפקידים, דף גורמי הפניה ומספרי חירום.","","לוודא שלכל בוגר/ת בטיפולי ידוע מי הגורם המטפל ואיך יוצרים איתו קשר."],
+[18,"2027-09-14",4,"עבודה עם משפחות ומעגלי תמיכה",R,"לבנות שיתוף פעולה עם משפחות ואפוטרופסים, ולשמור שקול הבוגר/ת יישאר במרכז.",["סבב: שיחה עם הורה שהייתה קשה לי, ומה למדתי ממנה","המשפחה כשותפה: ציפיות שונות (ביטחון מול עצמאות), חששות נפוצים (אובדן קצבה, פגיעה), תיאום ציפיות בתחילת תהליך, ההבדל בין שיתוף לבין קבלת החלטות במקום הבוגר/ת","משחק תפקידים: שיחה עם הורה שמתנגד/ת להשמה. תרגול הקשבה לחשש והצגת צעד קטן ובטוח","איך מזמינים את הבוגר/ת להיות בשיחה ולדבר בעצמו/ה","סיכום: משפט פתיחה מוסכם לשיחה ראשונה עם משפחה"],"תרחישים, דף חששות נפוצים ותשובות.","","לקיים שיחת תיאום ציפיות עם משפחה אחת, עם הבוגר/ת בחדר."],
+[19,"2027-09-28",2,"קבלת החלטות נתמכת ואוטונומיה",X,"להבין את גישת קבלת ההחלטות הנתמכת, ולתרגל הצגת אפשרויות בצורה שמאפשרת לבוגר/ת לבחור בעצמו/ה.",["תרגיל: \"החלטה שמישהו אחר קיבל בשבילי, ואיך הרגשתי\"","הרצאת המנחה: הזכות לבחור, ההבדל בין אפוטרופסות לבין תמיכה בקבלת החלטות, תפקיד הצוות, איזון בין בחירה לבין סיכון","בזוגות: בוגר/ת צריך/ה לבחור בין שתי הצעות עבודה. הכנת הסבר נגיש (תמונות, יתרונות וחסרונות פשוטים) ותרגול השיחה","מה עושים כשהבחירה של הבוגר/ת נראית לנו לא נכונה?","סיכום: שלוש שאלות שעוזרות לבוגר/ת לבחור"],"מצגת המנחה, כרטיסי בחירה עם תמונות.","","בהחלטה הבאה עם בוגר/ת, להציג לפחות שתי אפשרויות בצורה נגישה."],
+[20,"2027-10-12",0,"ניתוח מקרים בצוות (מפגש 2)",P,"להמשיך בשיטת ניתוח המקרים, לעקוב אחרי המקרה הקודם, ולתת לאיש/אשת צוות אחר/ת להנחות.",["מעקב אחרי המקרה ממפגש 15, לפי שאלות המעקב","מציג/ה חדש/ה מציג/ה מקרה לפי דף ההכנה (10 דק׳), ואחריה שאלות הבהרה (15 דק׳)","שאלות מעמיקות (10 דק׳) וסבב רעיונות (20 דק׳), בהנחיית איש/אשת צוות אחר/ת","תגובת המציג/ה ולמידה צוותית, לפי שלבים 5–6","שאלות רפלקציה על השיטה, והחלטה: האם להפוך את ניתוח המקרים לחלק קבוע בישיבות הצוות"],"דף ההכנה ודף השאלות ממפגש 15 (שלבים 1–6), טיימר.","המפגש נקבע ליום שאחרי יום כיפור, בין החגים. כדאי לוודא מראש שרוב הצוות זמין.","המציג/ה מעדכן/ת בהמשך מה ניסה/ניסתה.",[["שאלות מעקב (למציג/ה של מפגש 15)",["מה ניסית מאז, ומה קרה?","מה הבוגר/ת אמר/ה על השינוי?","מה הפתיע אותך?","מה הצעד הבא?"]],["שאלות רפלקציה על השיטה",["מה עזר לך כמציג/ה, ומה הפריע?","איזו שאלה הייתה הכי מועילה היום?","הצלחנו לעצור עצות שהגיעו מוקדם מדי?","באיזו תדירות ובאיזה פורמט נכון לנו לנתח מקרים?"]],["לשאר השלבים",["משתמשים באותן שאלות של שלבים 1–6 ממפגש 15."]]]],
+[21,"2027-10-26",7,"עזרה ראשונה ובטיחות בעבודה",X+" (מדריך/ת עזרה ראשונה מוסמך/ת)","להכיר עקרונות עזרה ראשונה בסיסית ונהלי חירום, ולזהות סיכוני בטיחות נפוצים באתרי העבודה של הבוגרים.",["סבב: אירוע בטיחות שראיתי או שמעתי עליו בשטח","עקרונות בסיסיים: הערכת זירה, קריאה לעזרה (101), חנק, התעלפות, פציעות קלות, פרכוס. נהלי החירום של העמותה","תרגול מעשי בתחנות, עם הדרכת המנחה","סיכוני בטיחות באתרי עבודה (מטבח, מחסן, ניקיון), ואיך מסבירים כללי בטיחות לבוגרים בשפה פשוטה ובתמונות","סיכום: בדיקה שלכל איש/אשת צוות יש מספרי חירום ופרטי קשר רלוונטיים"],"ציוד תרגול מהמנחה, דף נהלי חירום, דוגמאות לשלטי בטיחות בתמונות.","90 דקות מספיקות להיכרות בלבד. מפגש כזה אינו מחליף קורס עזרה ראשונה מוסמך.","לעבור עם בוגר/ת אחד/ת על כללי הבטיחות במקום העבודה שלו/ה."],
+[22,"2027-11-09",3,"התמודדות עם התנהגות מאתגרת בשטח",X,"להבין את הצורך שמאחורי ההתנהגות, להכיר דרכי מניעה והרגעה, ולתכנן תגובה צוותית אחידה.",["שאלה: \"מה היה קורה לפני האירוע האחרון שהיה לכם בשטח?\"","התנהגות כתקשורת: מה קרה לפני, מה קרה בזמן, מה קרה אחרי. גורמים מעוררים, סימנים מקדימים, ירידה במתח, שמירה על כבוד ועל ביטחון. מה עושים מול המעסיק אחרי אירוע","בשלשות: ניתוח שני אירועים לפי השאלות לפני, בזמן ואחרי, ובניית תכנית מניעה","מה אומרים למעסיק ולעמיתים אחרי אירוע, ואיך מחזירים את הבוגר/ת לשגרה","סיכום: דף תגובה צוותית אחידה"],"טופס ניתוח אירוע, תיאורי מקרים.","","לתעד אירוע אחד לפי השאלות לפני, בזמן ואחרי, ולהביא אותו לשיחת הדרכה."],
+[23,"2027-11-23",5,"שימור עובדים והתמדה בעבודה",R,"לזהות מוקדם סימנים לקושי בעבודה, ולבנות שגרת מעקב קבועה עם המעסיק ועם העובד/ת.",["נתון מהשטח: כמה מהבוגרים שהושמו השנה עדיין עובדים? מה מסביר את זה?","למה עובדים עוזבים או מפוטרים: התאמה, יחסים, שינוי במקום העבודה, קשיים מחוץ לעבודה. מה עוזר להתמיד: מעקב קבוע, תמיכה טבעית, התפתחות בתפקיד","בזוגות: בניית שגרת מעקב (תדירות, שאלות לעובד/ת, שאלות למעסיק) ותרגול שיחת מעקב","מיפוי: אילו בוגרים כרגע בסיכון לעזיבה, ומה הצעד הבא לכל אחד/ת","סיכום: שאלון מעקב קבוע לצוות"],"שאלון מעקב, טבלת מיפוי.","","לקיים שיחת מעקב עם שני מעסיקים בעזרת השאלון."],
+[24,"2027-12-07",1,"סיור לימודי במקום תעסוקה או בארגון עמית",R,"ללמוד ממודל עבודה אחר בשטח, ולהביא לצוות שני רעיונות לשיפור.",["לפני הסיור: חלוקת שאלות תצפית לכל איש/אשת צוות","הצגת המקום על ידי המארחים: המודל, האוכלוסייה והאתגרים","סיור ותצפית, ושיחה עם עובדים ומלווים","שאלות למארחים","סיכום צוותי קצר: מה ראינו שנרצה לנסות אצלנו"],"דף שאלות תצפית.","את 90 הדקות סופרים במקום עצמו, וזמן הנסיעה לא נכלל בהן. צריך לתאם הסעה ומקום מראש.","לבחור רעיון אחד מהסיור וליישם אותו עד המפגש האחרון."],
+[25,"2027-12-21",0,"סיכום שנה, משוב ותכנון 2028",R,"לבדוק את היעדים האישיים מינואר, לתת משוב על שנת ההדרכה, ולבחור נושאים לשנה הבאה.",["חלוקת כרטיסי היעד שנכתבו במפגש הראשון","כל אחד/ת: האם הגעתי ליעד, מה עזר, מה עיכב","משוב על השנה: מה היה הכי שימושי, מה פחות, באיזה פורמט נכון לנו ללמוד. הצבעה על נושאים ל־2028","הצגת נתוני השנה: נוכחות, הדרכות שבוצעו ותחומים שכוסו","סבב הוקרה: משהו שלמדתי מאיש/אשת צוות אחר/ת"],"כרטיסי היעד מינואר, טופס משוב, סיכום הנוכחות מהגאנט.","","הרכזת בונה את הגאנט ל־2028 לפי המשוב."]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const DAYS=["ראשון","שני","שלישי","רביעי","חמישי","שישי","שבת"];
+const MON=["ינו׳","פבר׳","מרץ","אפר׳","מאי","יוני","יולי","אוג׳","ספט׳","אוק׳","נוב׳","דצמ׳"];
+const MONL=["ינואר","פברואר","מרץ","אפריל","מאי","יוני","יולי","אוגוסט","ספטמבר","אוקטובר","נובמבר","דצמבר"];
+const pd=s=>{const[a,b,c]=s.split("-").map(Number);return new Date(a,b-1,c)};
+const fmt=d=>`יום ${DAYS[d.getDay()]}, ${d.getDate()} ב${MONL[d.getMonth()]} ${d.getFullYear()}`;
+const now=new Date();now.setHours(0,0,0,0);
+const nx=S.find(s=>pd(s[1])>=now);
+
+const nb=document.getElementById("nextBox");
+nb.innerHTML=nx?`<div class="t">${nx[0]}. ${esc(nx[3])}</div><div class="w">${esc(fmt(pd(nx[1])))} · ${esc(DOM[nx[2]])}</div><a href="#s${nx[0]}" data-open="${nx[0]}">למערך המלא</a>`:`<div class="t">כל 25 המפגשים של 2027 הסתיימו.</div>`;
+
+document.getElementById("legend").innerHTML=DOM.map((d,i)=>`<li class="d${i}"><span class="sw" aria-hidden="true"></span>${esc(d)}</li>`).join("");
+
+const g=document.getElementById("gTable");
+g.insertAdjacentHTML("beforeend",`<thead><tr><th scope="col">תחום</th>${MON.map((m,i)=>`<th scope="col"><span aria-hidden="true">${m}</span><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">${MONL[i]}</span></th>`).join("")}</tr></thead><tbody>${DOM.map((d,di)=>`<tr class="d${di}"><th scope="row">${esc(d)}</th>${MON.map((_,mi)=>`<td>${S.filter(s=>s[2]===di&&pd(s[1]).getMonth()===mi).map(s=>`<a class="chip${nx&&nx[0]===s[0]?" nx":""}" href="#s${s[0]}" data-open="${s[0]}" aria-label="מפגש ${s[0]}: ${esc(s[3])}, ${esc(fmt(pd(s[1])))}">${pd(s[1]).getDate()}</a>`).join("")}</td>`).join("")}</tr>`).join("")}</tbody>`);
+
+const cnt=DOM.map((_,i)=>S.filter(s=>s[2]===i).length),mx=Math.max(...cnt);
+document.getElementById("bars").innerHTML=DOM.map((d,i)=>`<div class="bar d${i}"><span>${esc(d)}</span><div class="tr" aria-hidden="true"><div class="fl" style="width:${cnt[i]/mx*100}%"></div></div><span class="v">${cnt[i]} מפגשים · ${(cnt[i]*1.5).toLocaleString("he-IL")} שעות</span></div>`).join("");
+
+const list=document.getElementById("list");
+list.innerHTML=S.map(s=>{const d=pd(s[1]);return `<details class="plan d${s[2]}" id="s${s[0]}" data-dom="${s[2]}"><summary><span class="n" aria-hidden="true">${s[0]}</span><h3>מפגש ${s[0]}: ${esc(s[3])}</h3><span class="m">${esc(fmt(d))} · ${esc(DOM[s[2]])} · מנחה: ${esc(s[4])}</span></summary><div class="body"><p class="goal"><strong>מטרות:</strong> ${esc(s[5])}</p><div class="scroll"><table><caption style="text-align:start;font-weight:800;padding-bottom:6px">מהלך המפגש</caption><thead><tr><th scope="col">זמן</th><th scope="col">שלב</th><th scope="col">מה עושים</th></tr></thead><tbody>${s[6].map((x,i)=>`<tr><td class="t">${T[i]}</td><td>${TL[i]}</td><td>${esc(x)}</td></tr>`).join("")}</tbody></table></div><dl><dt>חומרים</dt><dd>${esc(s[7])}</dd>${s[8]?`<dt>הערה</dt><dd>${esc(s[8])}</dd>`:""}<dt>משימת יישום</dt><dd>${esc(s[9])}</dd></dl>${s[10]?`<div class="qs"><h4>שאלות מנחות לניתוח מקרה</h4>${s[10].map(([t,l])=>`<h5>${esc(t)}</h5><ul>${l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`).join("")}</div>`:""}</div></details>`}).join("");
+
+let dom=-1;
+const fl=document.getElementById("filters");
+fl.innerHTML=`<button type="button" data-d="-1" aria-pressed="true">כל התחומים</button>`+DOM.map((d,i)=>`<button type="button" data-d="${i}" aria-pressed="false">${esc(d)}</button>`).join("");
+const q=document.getElementById("q"),count=document.getElementById("count");
+const apply=()=>{const t=q.value.trim();let n=0;for(const el of list.children){const ok=(dom<0||+el.dataset.dom===dom)&&(!t||el.textContent.includes(t));el.hidden=!ok;if(ok)n++}count.textContent=n===S.length?`מוצגים כל ${n} המפגשים`:n?`מוצגים ${n} מתוך ${S.length} מפגשים`:"לא נמצאו מפגשים. נסו מילה אחרת או בחרו \"כל התחומים\"."};
+fl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;dom=+b.dataset.d;for(const x of fl.children)x.setAttribute("aria-pressed",x===b);apply()});
+q.addEventListener("input",apply);apply();
+document.getElementById("openAll").onclick=()=>{for(const el of list.children)if(!el.hidden)el.open=true};
+document.getElementById("closeAll").onclick=()=>{for(const el of list.children)el.open=false};
+
+const openTo=id=>{const el=document.getElementById("s"+id);if(!el)return;if(el.hidden){dom=-1;q.value="";for(const x of fl.children)x.setAttribute("aria-pressed",x.dataset.d==="-1");apply()}el.open=true;el.querySelector("summary").focus({preventScroll:true});el.scrollIntoView({block:"start"})};
+document.addEventListener("click",e=>{const a=e.target.closest("[data-open]");if(!a)return;e.preventDefault();openTo(a.dataset.open);try{history.replaceState(null,"","#s"+a.dataset.open)}catch(_){}});
+const fromHash=()=>{const m=location.hash.match(/^#s(\d+)$/);if(m)openTo(m[1])};
+window.addEventListener("hashchange",fromHash);fromHash();
+
+const root=document.documentElement;
+let fs=17,hc=false;
+try{fs=+localStorage.getItem("fs")||17;hc=localStorage.getItem("hc")==="1"}catch(_){}
+const setUI=()=>{fs=Math.min(24,Math.max(15,fs));document.body.style.zoom=String(fs/17);root.classList.toggle("hc",hc);document.getElementById("hcBtn").setAttribute("aria-pressed",hc);try{localStorage.setItem("fs",fs);localStorage.setItem("hc",hc?"1":"0")}catch(_){}};
+document.getElementById("fsUp").onclick=()=>{fs+=1;setUI()};
+document.getElementById("fsDown").onclick=()=>{fs-=1;setUI()};
+document.getElementById("hcBtn").onclick=()=>{hc=!hc;setUI()};
+setUI();
+}
+</script>
+</body>
+</html>
